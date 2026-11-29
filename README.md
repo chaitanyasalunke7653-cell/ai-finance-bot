@@ -321,3 +321,7 @@ This project is completely GitHub-ready. Secret keys, database instances, and vi
 AI-generated summaries, budget suggestions, and calculations provided by Personal Finance Advisor Bot are for educational and personal planning purposes only. They do NOT constitute certified financial planning, tax guidance, investment recommendations, or legal financial advice.
 
 This software does not execute financial transactions, trade securities, or access automated banking APIs. Always consult a certified financial advisor or chartered accountant before making significant financial commitments.
+
+#documentation of project 
+
+https://drive.google.com/file/d/1UpWm9sFl7AtKbIcmWHtU9n56HmgdpXQy/view?usp=drivesdk
